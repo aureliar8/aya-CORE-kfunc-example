@@ -1,0 +1,3 @@
+target/
+loader/loader.test
+loader/skb_spike.o

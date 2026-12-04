@@ -1,0 +1,12 @@
+[package]
+name = "skb-spike"
+version = "0.1.0"
+edition = "2021"
+license = "Dual MIT/GPL"
+
+[dependencies]
+# Same version as epte-ebpf.
+aya-ebpf = "0.2.1"
+
+[profile.release]
+panic = "abort"

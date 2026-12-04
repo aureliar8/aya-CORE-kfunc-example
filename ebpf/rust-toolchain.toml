@@ -1,0 +1,4 @@
+[toolchain]
+# Same floating channel as epte-ebpf.
+channel = "nightly"
+components = ["rust-src"]
